@@ -1,0 +1,75 @@
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0; /* Color de fondo suave */
+    color: #333;
+    text-align: center;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 90%;
+}
+
+h1 {
+    color: #4CAF50; /* Color verde para la pregunta */
+    margin-bottom: 30px;
+    font-size: 1.8em;
+}
+
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Espacio entre los botones */
+    margin-top: 30px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: all 0.2s ease; /* Suaviza los cambios de tamaño y color */
+}
+
+.btn.no {
+    background-color: #FF6347; /* Rojo para el botón No */
+    color: white;
+}
+
+.btn.no:hover {
+    background-color: #E64A2F;
+}
+
+.btn.yes {
+    background-color: #4CAF50; /* Verde para el botón Sí */
+    color: white;
+}
+
+.btn.yes:hover {
+    background-color: #43A047;
+}
+
+/* Estilo para el mensaje final */
+.final-message {
+    font-size: 2em;
+    color: #28a745; /* Verde más oscuro */
+    margin-top: 40px;
+    font-weight: bold;
+    animation: fadeIn 1s ease-out; /* Animación de aparición */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
